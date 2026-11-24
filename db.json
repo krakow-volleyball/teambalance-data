@@ -175,6 +175,26 @@
             "artem-b"
           ],
           "note": "swapped Mikita L. and Vadim and Alex Y. and Denis B."
+        },
+        {
+          "seq": 3,
+          "sideA": [
+            "maria-sz",
+            "aleksandr-s",
+            "anastasia-l",
+            "alex-y",
+            "denis-b",
+            "oleksii-s"
+          ],
+          "sideB": [
+            "alexis-k",
+            "mikita-l",
+            "ilya-m",
+            "vadim",
+            "yulia",
+            "artem-b"
+          ],
+          "note": "swapped Alexis K. and Oleksii S."
         }
       ],
       "sets": [
