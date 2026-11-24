@@ -82,7 +82,7 @@
     {
       "id": "natalia",
       "name": "Natalia",
-      "active": false,
+      "active": true,
       "seedRating": 1500
     },
     {
