@@ -225,6 +225,28 @@
             "maria-sz"
           ],
           "note": "swapped Alexis K. and Mikita L. and Anastasia L. and Ilya M. and Vadim and Alex Y. and Denis B. and Oleksii S. and Yulia and Artem B. and Sergey and Natalia"
+        },
+        {
+          "seq": 5,
+          "sideA": [
+            "aleksandr-s",
+            "mikita-l",
+            "anastasia-l",
+            "vadim",
+            "alex-y",
+            "natalia",
+            "maria-sz"
+          ],
+          "sideB": [
+            "alexis-k",
+            "ilya-m",
+            "denis-b",
+            "oleksii-s",
+            "yulia",
+            "artem-b",
+            "sergey"
+          ],
+          "note": "swapped Vadim and Oleksii S. and Artem B. and Maria Sz."
         }
       ],
       "sets": [
