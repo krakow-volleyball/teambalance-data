@@ -1,1 +1,120 @@
-{"schemaVersion":1,"players":[],"sessions":[]}
+{
+  "schemaVersion": 1,
+  "players": [
+    {
+      "id": "maria-sz",
+      "name": "Maria Sz.",
+      "active": true,
+      "seedRating": 1500
+    },
+    {
+      "id": "aleksandr-s",
+      "name": "Aleksandr S.",
+      "active": true,
+      "seedRating": 1500
+    },
+    {
+      "id": "alexis-k",
+      "name": "Alexis K.",
+      "active": true,
+      "seedRating": 1500
+    },
+    {
+      "id": "mikita-l",
+      "name": "Mikita L.",
+      "active": true,
+      "seedRating": 1500
+    },
+    {
+      "id": "anastasia-l",
+      "name": "Anastasia L.",
+      "active": true,
+      "seedRating": 1500
+    },
+    {
+      "id": "ilya-m",
+      "name": "Ilya M.",
+      "active": true,
+      "seedRating": 1500
+    },
+    {
+      "id": "vadim",
+      "name": "Vadim",
+      "active": true,
+      "seedRating": 1500
+    },
+    {
+      "id": "alex-y",
+      "name": "Alex Y.",
+      "active": true,
+      "seedRating": 1500
+    },
+    {
+      "id": "denis-b",
+      "name": "Denis B.",
+      "active": true,
+      "seedRating": 1500
+    },
+    {
+      "id": "oleksii-s",
+      "name": "Oleksii S.",
+      "active": true,
+      "seedRating": 1500
+    },
+    {
+      "id": "yulia",
+      "name": "Yulia",
+      "active": true,
+      "seedRating": 1500
+    },
+    {
+      "id": "artem-b",
+      "name": "Artem B.",
+      "active": true,
+      "seedRating": 1500
+    },
+    {
+      "id": "sergey",
+      "name": "Sergey",
+      "active": true,
+      "seedRating": 1500
+    },
+    {
+      "id": "natalia",
+      "name": "Natalia",
+      "active": true,
+      "seedRating": 1500
+    },
+    {
+      "id": "yura",
+      "name": "Yura",
+      "active": true,
+      "seedRating": 1500
+    },
+    {
+      "id": "marek",
+      "name": "Marek",
+      "active": true,
+      "seedRating": 1500
+    },
+    {
+      "id": "cheba",
+      "name": "Cheba",
+      "active": true,
+      "seedRating": 1500
+    },
+    {
+      "id": "andrey-p",
+      "name": "Andrey P.",
+      "active": true,
+      "seedRating": 1500
+    },
+    {
+      "id": "aleksandra-p",
+      "name": "Aleksandra P.",
+      "active": true,
+      "seedRating": 1500
+    }
+  ],
+  "sessions": []
+}
