@@ -182,6 +182,31 @@
             ],
             "points": 20
           }
+        },
+        {
+          "lineupSeq": 1,
+          "sideA": {
+            "players": [
+              "maria-sz",
+              "aleksandr-s",
+              "alexis-k",
+              "mikita-l",
+              "anastasia-l",
+              "ilya-m"
+            ],
+            "points": 25
+          },
+          "sideB": {
+            "players": [
+              "vadim",
+              "alex-y",
+              "denis-b",
+              "oleksii-s",
+              "yulia",
+              "artem-b"
+            ],
+            "points": 20
+          }
         }
       ],
       "closedAt": null
