@@ -155,6 +155,26 @@
             "artem-b"
           ],
           "note": "initial split"
+        },
+        {
+          "seq": 2,
+          "sideA": [
+            "maria-sz",
+            "aleksandr-s",
+            "anastasia-l",
+            "vadim",
+            "alex-y",
+            "artem-b"
+          ],
+          "sideB": [
+            "alexis-k",
+            "mikita-l",
+            "ilya-m",
+            "denis-b",
+            "oleksii-s",
+            "yulia"
+          ],
+          "note": "swapped Alexis K. and Mikita L. and Ilya M. and Vadim and Alex Y. and Artem B."
         }
       ],
       "sets": [
