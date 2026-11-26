@@ -157,7 +157,33 @@
           "note": "initial split"
         }
       ],
-      "sets": [],
+      "sets": [
+        {
+          "lineupSeq": 1,
+          "sideA": {
+            "players": [
+              "maria-sz",
+              "aleksandr-s",
+              "mikita-l",
+              "ilya-m",
+              "vadim",
+              "yura"
+            ],
+            "points": 25
+          },
+          "sideB": {
+            "players": [
+              "alex-y",
+              "natalia",
+              "marek",
+              "cheba",
+              "andrey-p",
+              "aleksandra-p"
+            ],
+            "points": 21
+          }
+        }
+      ],
       "closedAt": null
     }
   ]
