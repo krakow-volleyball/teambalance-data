@@ -155,6 +155,26 @@
             "vadim"
           ],
           "note": "initial split"
+        },
+        {
+          "seq": 2,
+          "sideA": [
+            "maria-sz",
+            "aleksandr-s",
+            "alexis-k",
+            "ilya-m",
+            "denis-b",
+            "oleksii-s"
+          ],
+          "sideB": [
+            "mikita-l",
+            "anastasia-l",
+            "yura",
+            "marek",
+            "andrey-p",
+            "vadim"
+          ],
+          "note": "swapped Mikita L. and Denis B. and Oleksii S. and Yura"
         }
       ],
       "sets": [
