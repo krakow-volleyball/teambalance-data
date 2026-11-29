@@ -116,5 +116,49 @@
       "seedRating": 1350
     }
   ],
-  "sessions": []
+  "sessions": [
+    {
+      "id": "2026-11-29T09:49:25.984Z",
+      "label": "Sunday 29 Nov",
+      "playersOnCourt": 6,
+      "attendees": [
+        "maria-sz",
+        "aleksandr-s",
+        "alexis-k",
+        "mikita-l",
+        "anastasia-l",
+        "ilya-m",
+        "denis-b",
+        "oleksii-s",
+        "yura",
+        "marek",
+        "andrey-p",
+        "vadim"
+      ],
+      "lineups": [
+        {
+          "seq": 1,
+          "sideA": [
+            "maria-sz",
+            "aleksandr-s",
+            "alexis-k",
+            "mikita-l",
+            "ilya-m",
+            "yura"
+          ],
+          "sideB": [
+            "anastasia-l",
+            "denis-b",
+            "oleksii-s",
+            "marek",
+            "andrey-p",
+            "vadim"
+          ],
+          "note": "initial split"
+        }
+      ],
+      "sets": [],
+      "closedAt": null
+    }
+  ]
 }
