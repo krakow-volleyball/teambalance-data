@@ -325,49 +325,6 @@
         }
       ],
       "closedAt": "2026-11-29T12:03:22.195Z"
-    },
-    {
-      "id": "2026-11-29T09:50:11.183Z",
-      "label": "Sunday 29 Nov",
-      "playersOnCourt": 6,
-      "attendees": [
-        "maria-sz",
-        "aleksandr-s",
-        "alexis-k",
-        "mikita-l",
-        "anastasia-l",
-        "ilya-m",
-        "vadim",
-        "denis-b",
-        "oleksii-s",
-        "yura",
-        "andrey-p",
-        "marek"
-      ],
-      "lineups": [
-        {
-          "seq": 1,
-          "sideA": [
-            "maria-sz",
-            "aleksandr-s",
-            "alexis-k",
-            "mikita-l",
-            "ilya-m",
-            "yura"
-          ],
-          "sideB": [
-            "anastasia-l",
-            "vadim",
-            "denis-b",
-            "oleksii-s",
-            "andrey-p",
-            "marek"
-          ],
-          "note": "initial split"
-        }
-      ],
-      "sets": [],
-      "closedAt": "2026-11-29T12:03:51.216Z"
     }
   ]
 }
