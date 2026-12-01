@@ -325,51 +325,6 @@
         }
       ],
       "closedAt": "2026-11-29T12:03:22.195Z"
-    },
-    {
-      "id": "2026-12-01T11:05:38.975Z",
-      "label": "Tuesday 1 Dec",
-      "playersOnCourt": 6,
-      "attendees": [
-        "vadim",
-        "alex-y",
-        "denis-b",
-        "oleksii-s",
-        "yulia",
-        "artem-b",
-        "sergey",
-        "natalia",
-        "yura",
-        "marek",
-        "cheba",
-        "andrey-p",
-        "aleksandra-p"
-      ],
-      "lineups": [
-        {
-          "seq": 1,
-          "sideA": [
-            "alex-y",
-            "denis-b",
-            "yulia",
-            "sergey",
-            "natalia",
-            "yura",
-            "marek"
-          ],
-          "sideB": [
-            "vadim",
-            "oleksii-s",
-            "artem-b",
-            "cheba",
-            "andrey-p",
-            "aleksandra-p"
-          ],
-          "note": "initial split"
-        }
-      ],
-      "sets": [],
-      "closedAt": "2026-12-01T11:06:18.106Z"
     }
   ]
 }
