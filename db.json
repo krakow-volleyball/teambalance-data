@@ -366,6 +366,27 @@
             "aleksandra-p"
           ],
           "note": "initial split"
+        },
+        {
+          "seq": 2,
+          "sideA": [
+            "maria-sz",
+            "mikita-l",
+            "anastasia-l",
+            "yura",
+            "marek",
+            "cheba",
+            "aleksandra-p"
+          ],
+          "sideB": [
+            "aleksandr-s",
+            "alexis-k",
+            "ilya-m",
+            "vadim",
+            "alex-y",
+            "andrey-p"
+          ],
+          "note": "swapped Aleksandr S. and Alexis K. and Mikita L. and Anastasia L. and Ilya M. and Vadim and Yura and Marek and Andrey P. and Aleksandra P."
         }
       ],
       "sets": [
