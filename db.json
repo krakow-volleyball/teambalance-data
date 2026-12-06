@@ -325,6 +325,51 @@
         }
       ],
       "closedAt": "2026-11-29T12:03:22.195Z"
+    },
+    {
+      "id": "2026-12-06T09:52:05.124Z",
+      "label": "Sunday 6 Dec",
+      "playersOnCourt": 6,
+      "attendees": [
+        "maria-sz",
+        "aleksandr-s",
+        "alexis-k",
+        "mikita-l",
+        "anastasia-l",
+        "ilya-m",
+        "vadim",
+        "denis-b",
+        "yura",
+        "marek",
+        "cheba",
+        "yulia",
+        "andrey-p"
+      ],
+      "lineups": [
+        {
+          "seq": 1,
+          "sideA": [
+            "maria-sz",
+            "mikita-l",
+            "denis-b",
+            "yura",
+            "marek",
+            "cheba",
+            "yulia"
+          ],
+          "sideB": [
+            "aleksandr-s",
+            "alexis-k",
+            "anastasia-l",
+            "ilya-m",
+            "vadim",
+            "andrey-p"
+          ],
+          "note": "initial split"
+        }
+      ],
+      "sets": [],
+      "closedAt": null
     }
   ]
 }
