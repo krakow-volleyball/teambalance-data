@@ -441,6 +441,32 @@
             ],
             "points": 25
           }
+        },
+        {
+          "lineupSeq": 2,
+          "sideA": {
+            "players": [
+              "aleksandr-s",
+              "mikita-l",
+              "denis-b",
+              "yura",
+              "marek",
+              "cheba",
+              "yulia"
+            ],
+            "points": 25
+          },
+          "sideB": {
+            "players": [
+              "maria-sz",
+              "alexis-k",
+              "anastasia-l",
+              "ilya-m",
+              "vadim",
+              "andrey-p"
+            ],
+            "points": 18
+          }
         }
       ],
       "closedAt": null
