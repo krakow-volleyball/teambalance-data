@@ -548,6 +548,240 @@
         }
       ],
       "closedAt": "2026-12-06T12:04:58.077Z"
+    },
+    {
+      "id": "2026-12-13T10:10:45.096Z",
+      "label": "Sunday 13 Dec",
+      "playersOnCourt": 6,
+      "attendees": [
+        "maria-sz",
+        "aleksandr-s",
+        "alexis-k",
+        "mikita-l",
+        "anastasia-l",
+        "ilya-m",
+        "vadim",
+        "denis-b",
+        "oleksii-s",
+        "yulia",
+        "andrey-p",
+        "cheba"
+      ],
+      "lineups": [
+        {
+          "seq": 1,
+          "sideA": [
+            "maria-sz",
+            "aleksandr-s",
+            "anastasia-l",
+            "oleksii-s",
+            "andrey-p",
+            "cheba"
+          ],
+          "sideB": [
+            "alexis-k",
+            "mikita-l",
+            "ilya-m",
+            "vadim",
+            "denis-b",
+            "yulia"
+          ],
+          "note": "initial split"
+        },
+        {
+          "seq": 2,
+          "sideA": [
+            "maria-sz",
+            "aleksandr-s",
+            "mikita-l",
+            "vadim",
+            "oleksii-s",
+            "yulia"
+          ],
+          "sideB": [
+            "alexis-k",
+            "anastasia-l",
+            "ilya-m",
+            "denis-b",
+            "andrey-p",
+            "cheba"
+          ],
+          "note": "swapped Mikita L. and Anastasia L. and Vadim and Yulia and Andrey P. and Cheba"
+        },
+        {
+          "seq": 3,
+          "sideA": [
+            "maria-sz",
+            "aleksandr-s",
+            "mikita-l",
+            "anastasia-l",
+            "ilya-m",
+            "denis-b"
+          ],
+          "sideB": [
+            "alexis-k",
+            "vadim",
+            "oleksii-s",
+            "yulia",
+            "andrey-p",
+            "cheba"
+          ],
+          "note": "swapped Anastasia L. and Ilya M. and Vadim and Denis B. and Oleksii S. and Yulia"
+        }
+      ],
+      "sets": [
+        {
+          "lineupSeq": 1,
+          "sideA": {
+            "players": [
+              "maria-sz",
+              "aleksandr-s",
+              "anastasia-l",
+              "oleksii-s",
+              "andrey-p",
+              "cheba"
+            ],
+            "points": 25
+          },
+          "sideB": {
+            "players": [
+              "alexis-k",
+              "mikita-l",
+              "ilya-m",
+              "vadim",
+              "denis-b",
+              "yulia"
+            ],
+            "points": 22
+          }
+        },
+        {
+          "lineupSeq": 1,
+          "sideA": {
+            "players": [
+              "maria-sz",
+              "aleksandr-s",
+              "anastasia-l",
+              "oleksii-s",
+              "andrey-p",
+              "cheba"
+            ],
+            "points": 25
+          },
+          "sideB": {
+            "players": [
+              "alexis-k",
+              "mikita-l",
+              "ilya-m",
+              "vadim",
+              "denis-b",
+              "yulia"
+            ],
+            "points": 15
+          }
+        },
+        {
+          "lineupSeq": 2,
+          "sideA": {
+            "players": [
+              "maria-sz",
+              "aleksandr-s",
+              "mikita-l",
+              "vadim",
+              "oleksii-s",
+              "yulia"
+            ],
+            "points": 23
+          },
+          "sideB": {
+            "players": [
+              "alexis-k",
+              "anastasia-l",
+              "ilya-m",
+              "denis-b",
+              "andrey-p",
+              "cheba"
+            ],
+            "points": 25
+          }
+        },
+        {
+          "lineupSeq": 2,
+          "sideA": {
+            "players": [
+              "maria-sz",
+              "aleksandr-s",
+              "mikita-l",
+              "vadim",
+              "oleksii-s",
+              "yulia"
+            ],
+            "points": 13
+          },
+          "sideB": {
+            "players": [
+              "alexis-k",
+              "anastasia-l",
+              "ilya-m",
+              "denis-b",
+              "andrey-p",
+              "cheba"
+            ],
+            "points": 25
+          }
+        },
+        {
+          "lineupSeq": 3,
+          "sideA": {
+            "players": [
+              "maria-sz",
+              "aleksandr-s",
+              "mikita-l",
+              "anastasia-l",
+              "ilya-m",
+              "denis-b"
+            ],
+            "points": 17
+          },
+          "sideB": {
+            "players": [
+              "alexis-k",
+              "vadim",
+              "oleksii-s",
+              "yulia",
+              "andrey-p",
+              "cheba"
+            ],
+            "points": 25
+          }
+        },
+        {
+          "lineupSeq": 3,
+          "sideA": {
+            "players": [
+              "maria-sz",
+              "aleksandr-s",
+              "mikita-l",
+              "anastasia-l",
+              "ilya-m",
+              "denis-b"
+            ],
+            "points": 21
+          },
+          "sideB": {
+            "players": [
+              "alexis-k",
+              "vadim",
+              "oleksii-s",
+              "yulia",
+              "andrey-p",
+              "cheba"
+            ],
+            "points": 25
+          }
+        }
+      ],
+      "closedAt": "2026-12-13T12:02:26.744Z"
     }
   ]
 }
