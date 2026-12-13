@@ -1,0 +1,55 @@
+name: Notify site
+
+# This repo holds the data; the site lives in ososevych/teambalance and is
+# deliberately separate (ADR 0001 over there: committing scores into the site's
+# own repo would throttle Pages builds mid-session).
+#
+# The site bakes an og:image and og:title per session so a shared link previews
+# as that session, which makes those pages a snapshot of this file at build
+# time. Nothing here can rebuild the site on its own, so closing a session has
+# to ask — otherwise the preview stays as old as the site's last push.
+#
+# Needs the secret SITE_DISPATCH_TOKEN: a fine-grained PAT scoped to
+# ososevych/teambalance alone, with Contents: read and write.
+on:
+  push:
+    branches: [main]
+    paths: ['db.json']
+  # So a stale preview can be fixed from here without waiting for a write.
+  workflow_dispatch:
+
+# A session is recorded one set at a time, so a busy evening fires this
+# repeatedly. Only the newest matters — the site rebuilds from the whole file —
+# and superseding the older runs keeps six sets from becoming six Pages builds
+# against the limit of ten an hour.
+concurrency:
+  group: notify-site
+  cancel-in-progress: true
+
+# Nothing here reads or writes this repo; the only credential used is the
+# secret below.
+permissions: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask the site to rebuild
+        env:
+          TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then
+            echo "::error::SITE_DISPATCH_TOKEN is not set. The site will not rebuild, so session previews will go stale. See docs/share-pages.md in the site repo."
+            exit 1
+          fi
+          # --fail turns an expired or under-scoped token into a failed run.
+          # A dead token is otherwise silent, and the symptom is a stale link
+          # preview weeks later rather than anything that looks like an error.
+          curl --fail --silent --show-error \
+            -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer $TOKEN" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            https://api.github.com/repos/ososevych/teambalance/dispatches \
+            -d '{"event_type":"data-changed"}'
+          echo "Asked ososevych/teambalance to rebuild."
