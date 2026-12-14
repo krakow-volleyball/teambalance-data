@@ -782,6 +782,49 @@
         }
       ],
       "closedAt": "2026-12-13T12:02:26.744Z"
+    },
+    {
+      "id": "2026-12-14T13:22:36.432Z",
+      "label": "Monday, Dec 14",
+      "playersOnCourt": 6,
+      "attendees": [
+        "maria-sz",
+        "aleksandr-s",
+        "alexis-k",
+        "mikita-l",
+        "anastasia-l",
+        "ilya-m",
+        "vadim",
+        "alex-y",
+        "denis-b",
+        "oleksii-s",
+        "yulia",
+        "artem-b"
+      ],
+      "lineups": [
+        {
+          "seq": 1,
+          "sideA": [
+            "maria-sz",
+            "aleksandr-s",
+            "alexis-k",
+            "vadim",
+            "yulia",
+            "artem-b"
+          ],
+          "sideB": [
+            "mikita-l",
+            "anastasia-l",
+            "ilya-m",
+            "alex-y",
+            "denis-b",
+            "oleksii-s"
+          ],
+          "note": "initial split"
+        }
+      ],
+      "sets": [],
+      "closedAt": null
     }
   ]
 }
