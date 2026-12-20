@@ -782,6 +782,51 @@
         }
       ],
       "closedAt": "2026-12-13T12:02:26.744Z"
+    },
+    {
+      "id": "2026-12-20T10:28:13.083Z",
+      "label": "Sunday 20 Dec",
+      "playersOnCourt": 6,
+      "attendees": [
+        "maria-sz",
+        "aleksandr-s",
+        "denis-b",
+        "andrey-p",
+        "vadim",
+        "ilya-m",
+        "cheba",
+        "mikita-l",
+        "anastasia-l",
+        "alexis-k",
+        "yulia",
+        "sergey",
+        "yura"
+      ],
+      "lineups": [
+        {
+          "seq": 1,
+          "sideA": [
+            "denis-b",
+            "vadim",
+            "ilya-m",
+            "cheba",
+            "anastasia-l",
+            "yulia",
+            "yura"
+          ],
+          "sideB": [
+            "maria-sz",
+            "aleksandr-s",
+            "andrey-p",
+            "mikita-l",
+            "alexis-k",
+            "sergey"
+          ],
+          "note": "initial split"
+        }
+      ],
+      "sets": [],
+      "closedAt": null
     }
   ]
 }
