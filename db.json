@@ -823,6 +823,27 @@
             "sergey"
           ],
           "note": "initial split"
+        },
+        {
+          "seq": 2,
+          "sideA": [
+            "denis-b",
+            "andrey-p",
+            "vadim",
+            "cheba",
+            "mikita-l",
+            "anastasia-l",
+            "sergey"
+          ],
+          "sideB": [
+            "maria-sz",
+            "aleksandr-s",
+            "ilya-m",
+            "alexis-k",
+            "yulia",
+            "yura"
+          ],
+          "note": "swapped Andrey P. and Ilya M. and Mikita L. and Yulia and Sergey and Yura"
         }
       ],
       "sets": [
